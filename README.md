@@ -22,7 +22,7 @@ Here are some ideas to get you started:
 ## Skills & Tools
 
 **Languages:** C++, Java, Python, C, Javascript  
-**Tools & Platforms:** Perfoce, Git, GitHub, Visual Studio  
+**Tools & Platforms:** Perforce, Git, GitHub, Visual Studio  
 **Other Interests:** Game engines
 
 ---
